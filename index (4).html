@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ritik Kumar — aspiring Data Analyst building practical skills in Excel, SQL and Power BI.">
+  <title>Ritik Kumar | Data Analyst Portfolio</title>
+  <style>
+    :root {
+      --bg: #111111;
+      --surface: #191817;
+      --text: #f5f1e8;
+      --muted: #bdb8ae;
+      --gold: #e6b35e;
+      --gold-dark: #c99545;
+      --border: #5b4a32;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, Arial, Helvetica, sans-serif;
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1120px, 88%); margin: 0 auto; }
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 25px 0; border-bottom: 1px solid rgba(230,179,94,.16);
+    }
+    .brand { font-size: 1.2rem; font-weight: 800; letter-spacing: .3px; }
+    .brand span { color: var(--gold); }
+    nav { display: flex; gap: 26px; color: var(--muted); font-size: .94rem; }
+    nav a:hover, .text-link:hover { color: var(--gold); }
+    .hero { min-height: 650px; display: flex; flex-direction: column; justify-content: center; padding: 70px 0 90px; }
+    .eyebrow { color: var(--gold); text-transform: uppercase; letter-spacing: 3px; font-size: .78rem; font-weight: 700; }
+    h1 { font-size: clamp(3rem, 8vw, 5.8rem); line-height: 1.06; letter-spacing: -3px; max-width: 1000px; margin: 22px 0; }
+    h1 span { color: var(--gold); }
+    .intro { color: var(--muted); font-size: clamp(1rem, 2vw, 1.18rem); max-width: 760px; margin: 0 0 30px; }
+    .actions { display: flex; flex-wrap: wrap; gap: 13px; }
+    .btn { display: inline-block; padding: 13px 20px; border-radius: 8px; font-weight: 700; font-size: .92rem; transition: .2s; }
+    .btn-primary { background: var(--gold); color: #17130d; border: 1px solid var(--gold); }
+    .btn-primary:hover { background: var(--gold-dark); border-color: var(--gold-dark); transform: translateY(-2px); }
+    .btn-outline { border: 1px solid var(--border); color: var(--text); }
+    .btn-outline:hover { border-color: var(--gold); color: var(--gold); }
+    section { padding: 76px 0; border-top: 1px solid rgba(230,179,94,.13); }
+    .section-label { color: var(--gold); text-transform: uppercase; letter-spacing: 2.5px; font-size: .75rem; font-weight: 800; }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); line-height: 1.15; margin: 12px 0 22px; letter-spacing: -1px; }
+    .section-copy { color: var(--muted); max-width: 760px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin-top: 30px; }
+    .card { background: var(--surface); border: 1px solid rgba(230,179,94,.18); border-radius: 14px; padding: 24px; }
+    .card h3 { margin: 0 0 10px; font-size: 1.15rem; }
+    .card p { color: var(--muted); margin: 0; font-size: .95rem; }
+    .tag { display: inline-block; margin: 8px 6px 0 0; padding: 5px 10px; border-radius: 30px; background: rgba(230,179,94,.1); color: var(--gold); font-size: .78rem; }
+    .project-card { min-height: 190px; display: flex; flex-direction: column; justify-content: space-between; }
+    .project-card a { color: var(--gold); font-weight: 700; margin-top: 20px; }
+    .contact-panel { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: clamp(24px, 5vw, 48px); }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px; }
+    footer { padding: 28px 0; color: var(--muted); font-size: .85rem; text-align: center; }
+    @media (max-width: 760px) {
+      header { align-items: flex-start; gap: 18px; flex-direction: column; }
+      nav { flex-wrap: wrap; gap: 15px; }
+      .hero { min-height: 570px; padding: 65px 0; }
+      h1 { letter-spacing: -1.8px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding: 58px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <a class="brand" href="#home">RITIK<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="home" style="border-top:0">
+        <div class="eyebrow">Aspiring Data Analyst</div>
+        <h1>Turning data into<br><span>meaningful</span> insights.</h1>
+        <p class="intro">Hi, I'm Ritik Kumar. I'm an aspiring Data Analyst and a fresher building practical skills in Excel, SQL and Power BI. I enjoy exploring data, finding patterns and presenting information through clear dashboards.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#projects">Explore My Work</a>
+          <a class="btn btn-outline" href="#contact">Contact Me</a>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="section-label">About Me</div>
+        <h2>Curious about data.<br>Focused on clear insights.</h2>
+        <p class="section-copy">I am at the beginning of my data analytics career and developing hands-on skills through practical exercises and projects. My goal is to turn raw information into useful findings and easy-to-understand reports.</p>
+      </section>
+
+      <section id="skills">
+        <div class="section-label">What I Work With</div>
+        <h2>Skills & tools</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Excel</h3>
+            <p>Working with spreadsheets, cleaning data and summarizing information.</p>
+            <span class="tag">Formulas</span><span class="tag">Pivot Tables</span><span class="tag">Lookups</span><span class="tag">Data Cleaning</span>
+          </article>
+          <article class="card">
+            <h3>SQL</h3>
+            <p>Learning to query, filter, combine and summarize structured data.</p>
+            <span class="tag">SELECT</span><span class="tag">WHERE</span><span class="tag">GROUP BY</span><span class="tag">JOINS</span>
+          </article>
+          <article class="card">
+            <h3>Power BI</h3>
+            <p>Building visual reports and dashboards to communicate data insights.</p>
+            <span class="tag">Dashboards</span><span class="tag">Power Query</span><span class="tag">DAX</span><span class="tag">Data Visualization</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="projects">
+        <div class="section-label">Selected Work</div>
+        <h2>Projects</h2>
+        <p class="section-copy">A place to showcase practical work as I continue learning and building my analytics portfolio.</p>
+        <div class="grid">
+          <article class="card project-card">
+            <div>
+              <h3>E-commerce Sales Dashboard</h3>
+              <p>A dashboard project focused on exploring sales performance and presenting key business metrics.</p>
+              <span class="tag">Power BI</span><span class="tag">Data Analysis</span>
+            </div>
+            <a href="mailto:ritikkumarspn23@gmail.com?subject=E-commerce%20Sales%20Dashboard">Ask about this project ↗</a>
+          </article>
+          <article class="card project-card">
+            <div>
+              <h3>Excel Practice & Analysis</h3>
+              <p>Spreadsheet exercises covering formulas, data cleaning, summaries and reporting.</p>
+              <span class="tag">Excel</span><span class="tag">Reporting</span>
+            </div>
+            <a href="mailto:ritikkumarspn23@gmail.com?subject=Excel%20Projects">Ask about this project ↗</a>
+          </article>
+          <article class="card project-card">
+            <div>
+              <h3>More projects coming soon</h3>
+              <p>I'm continuously practicing and adding new projects to strengthen my analytics skills.</p>
+              <span class="tag">Learning</span><span class="tag">Growing</span>
+            </div>
+            <a href="#contact">Connect with me ↗</a>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <div class="contact-panel">
+          <div class="section-label">Let's Connect</div>
+          <h2>Have an opportunity or a project in mind?</h2>
+          <p class="section-copy">I'd be happy to connect, learn and discuss entry-level data analytics opportunities.</p>
+          <div class="contact-links">
+            <a class="btn btn-primary" href="mailto:ritikkumarspn23@gmail.com">Email Me</a>
+            <a class="btn btn-outline" href="https://www.linkedin.com/in/ritik-kumar-839888371/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a class="btn btn-outline" href="https://www.naukri.com/mnjuser/profile" target="_blank" rel="noopener noreferrer">Naukri.com</a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>© 2026 Ritik Kumar · Data Analyst Portfolio</footer>
+  </div>
+</body>
+</html>
